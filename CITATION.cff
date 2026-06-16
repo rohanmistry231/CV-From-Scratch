@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "CV From Scratch"
+message: "If you use this repository in academic work, please cite it."
+type: software
+authors:
+  - family-names: "Mistry"
+    given-names: "Rohan"
+    alias: rohanmistry231
+repository-code: "https://github.com/rohanmistry231/cv-from-scratch"
+license: MIT
